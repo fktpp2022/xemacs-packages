@@ -31,7 +31,7 @@ XEMACS_PACKAGES_BASE := $(shell while [ ! -f XEmacs.rules ]; do \
 
 DEPENDS_FILE_NAME = pdepends.mk
 
-all: autoloads bytecompile
+include ${XEMACS_PACKAGES_BASE}/meta-targets.rules
 
 bytecompile:: compile
 
