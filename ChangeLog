@@ -1,3 +1,406 @@
+2016-06-21  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2016-02-08  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2016-01-25  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2016-01-16  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2016-01-13  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2016-01-11  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: build.
+
+2016-01-11  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2016-01-05  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2016-01-04  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, tramp, general-docs.
+
+2015-10-12  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edit-utils, prog-modes.
+
+2015-10-04  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: tramp.
+
+2015-10-02  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: gnus.
+
+2015-09-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: gnus.
+
+2015-09-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: general-docs.
+
+2015-09-17  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2015-07-10  Steve Youngs  <steve@sxemacs.org>
+
+	* XEmacs.rules: Use BUILD_WITH_SXEMACS to let SXEmacs build
+	custom-defines and do auto-autoloads the same way as XEmacs 21.5.
+
+	* Local.rules.template (BUILD_WITH_SXEMACS): New, default unset.
+	Allows building packages with SXEmacs.
+
+2015-05-17  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base, cc-mode.
+
+2015-04-27  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2015-04-13  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2015-02-28  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, gnus.
+
+2015-02-01  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2015-01-24  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: tramp.
+
+2015-01-22  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: tramp.
+
+2015-01-12  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base, cc-mode.
+
+2014-12-30  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: tramp.
+
+2014-12-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: auctex.
+
+2014-11-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2014-11-17  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2014-11-01  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2014-10-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2014-10-16  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base, edit-utils.
+
+2014-10-16  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: auctex, cc-mode, latin-unity, leim, mule-base, mule-ucs.
+
+2014-09-08  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base, cc-mode, calendar, net-utils, gnus, leim.
+
+2014-07-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: fsf-compat, ispell.
+
+2014-07-05  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: auctex.
+
+2014-06-29  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: auctex.
+
+2014-06-29  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: ispell, ocaml, psgml, text-modes.
+
+2014-06-29  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, ispell, ocaml, psgml, text-modes.
+
+2014-06-23  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: tramp.
+
+2014-06-22  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: mule-base, skk, mew, riece, w3, vm, x-symbol, tramp, tm, gnus.
+
+2014-06-18  Jerry James  <james@xemacs.org>
+
+	* package-net-packages.el
+	(package-net-packages-batch-convert-index-to-ini): consume command
+	line arguments instead of just peeking at them.
+
+2014-06-02  Jerry James  <james@xemacs.org>
+
+	* Local.rules.template: Support texi2any.  Drop support for
+	texi2html 1.56k, which is more than a decade old.
+	* XEmacs.rules: Support	encoding info files in UTF-8 with XEmacs
+	21.5 and encoding HTML files in UTF-8 with all XEmacs versions.
+
+2014-05-30  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2014-05-27  Mats Lidell  <matsl@xemacs.org>
+
+	* MAINTAINERS: Simon Josefsson retires. Move his packages to the
+	XEmacs Development Team.
+
+2014-05-26  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: scheme.
+
+2014-05-22  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: ecb, gnus, mail-lib, tramp.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edict egg-its latin-euro-standards
+	latin-unity leim locale lookup mule-base mule-ucs skk
+	cogre debug ecrypto edit-utils edt eshell ess eudc footnote
+	fortran-modes frame-icon fsf-compat games gnus haskell-mode
+	hm--html-menus ispell misc-games mmm-mode ocaml oo-browser
+	pcomplete perl-modes pgg psgml python-modes reftex riece rmail
+	ruby-modes sasl sgml sounds-au sounds-wav strokes supercite
+	texinfo text-modes textools tm tpu vc vc-cc view-process viper
+	vm w3 x-symbol xemacs-base xlib xslide xslt-process xwem 
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+
+2014-05-13  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: tramp.
+
+2014-05-12  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: fsf-compat.
+
+2014-04-07  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: fsf-compat, net-utils.
+
+2014-01-07  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edit-utils.
+
+2013-12-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base.
+
+2013-12-12  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base.
+
+2013-11-12  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: hyperbole.
+
+2013-10-28  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-10-22  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-10-14  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, haskell-mode.
+
+2013-10-04  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: tramp.
+
+2013-09-22  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-09-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-09-02  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: leim, erc, misc-games, xemacs-base.
+
+2013-06-24  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: efs.
+
+2013-06-17  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edit-utils.
+
+2013-06-03  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, xemacs-base.
+
+2013-05-28  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-05-07  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-04-17  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, hyperbole, prog-modes.
+
+2013-04-04  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-03-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edit-utils, tramp, xemacs-base.
+
+2013-03-09  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base, scheme.
+
+2013-03-06  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2013-02-22  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base, os-utils.
+
+2013-02-08  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, tramp.
+
+2013-02-08  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, tramp.
+
+2013-01-27  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, ediff, pcl-cvs, tramp.
+
+2012-12-28  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-12-16  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edit-utils, prog-modes.
+
+2012-12-10  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-11-21  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edit-utils.
+
+2012-11-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: edit-utils.
+
+2012-09-11  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-09-03  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, prog-modes.
+
+2012-06-26  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: gnus.
+
+2012-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: w3.
+
+2012-05-14  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: prog-modes.
+
+2012-05-11  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: xemacs-base.
+
+2012-05-11  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: w3.
+
+2012-04-23  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-04-16  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-03-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-03-06  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-02-14  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-01-13  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode, edit-utils, hyperbole.
+
+2012-01-10  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: cc-mode.
+
+2012-01-10  Norbert Koch  <viteno@xemacs.org>
+
+	* Packages released: Sun, cc-mode, ede, edit-utils, eudc, mmm-mode, net-utils, text-modes, speedbar, w3, xemacs-base.
+
 2011-10-24  Norbert Koch  <viteno@xemacs.org>
 
 	* Packages released: cc-mode, leim, ruby-modes.

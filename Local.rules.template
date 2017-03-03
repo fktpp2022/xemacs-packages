@@ -8,6 +8,9 @@
 
 # Path to XEmacs to use for byte compilation.
 #
+# Using SXEmacs is also possible, though not supported by the XEmacs
+# maintainers.  See 'BUILD_WITH_SXEMACS' below.
+#
 # (Double-quote path under native MS Windows if there are embedded spaces.)
 XEMACS_BINARY = xemacs
 
@@ -18,6 +21,12 @@ XEMACS_BINARY = xemacs
 # Ben has yet to commit the workspace that enables these new features,
 # so I have defaulted this to 'off' until he does. SY.
 XEMACS_21_5 = 
+
+## SXEmacs
+# SXEmacs has _some_ 21.5 features, but not quite enough to build all
+# the packages with XEMACS_21_5 set, so when building with SXEmacs,
+# set BUILD_WITH_SXEMACS to 't' and leave XEMACS_21_5 unset.
+BUILD_WITH_SXEMACS =
 
 # Should we build the Mule packages?  Set to 't' if you do not have/want Mule.
 #
@@ -84,10 +93,9 @@ XEMACS_INSTALLED_PACKAGES_ROOT = /usr/local/share/xemacs
 symlink = 
 
 # If `t', the build process will build and install .html versions of the
-# doc files.  NOTE: texi2html 1.56k (#### perhaps 1.64 is better?) issues
-# complaints about a large number of files that pass `makeinfo' just fine.
-# This doesn't prevent it from building the .html files, though.
-#
+# doc files.  NOTE: texi2html and texi2any both issue complaints about a
+# large number of files that pass `makeinfo' just fine.  This doesn't
+# prevent it from building the .html files, though.
 INSTALL_HTML =
 
 ##################### End settings that commonly need to be changed
@@ -190,18 +198,13 @@ EXCLUDES =					\
 #
 MAKEINFO = makeinfo
 
-# path to texi2html
+# path to texi2html or texi2any
 #
-TEXI2HTML = texi2html
-# texi2html 1.56k on Cygwin has "-split_chapter", whereas newer versions
-# (eg. 1.64) has "-split chapter", this should work either way.  1.56k doesn't
-# have "-help" and 1.64 doesn't have "-usage", but doing "-help" with 1.56k
-# outputs the usage anyway :P
-ifneq ('$(shell sh -c "texi2html -help 2>&1 | grep -l split_chapter")','')
-TEXI2HTML_FLAGS = -split_chapter
-TEXI2HTML_1_56K = t
-else
+TEXI2HTML = texi2any
+ifeq ($(TEXI2HTML),texi2html)
 TEXI2HTML_FLAGS = -split chapter
+else
+TEXI2HTML_FLAGS = --html --split=chapter
 endif
 
 
