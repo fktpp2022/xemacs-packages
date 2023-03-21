@@ -561,7 +561,7 @@ $(pkg_tar): $(STAGING)/$(MANIFEST)
 
 	(cd $(STAGING);				\
 	  $(TAR) $(EXCLUDES) --create --owner=0 --group=0 --file $(pkg_tar) \
-		`cat $(MANIFEST)`)
+		`sort -u $(MANIFEST)`)
 
 
 $(pkg_tar).gz: $(pkg_tar)
