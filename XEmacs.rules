@@ -41,13 +41,9 @@
 # -----------
 #
 # AUTHOR_VERSION = 1.4.9
-# PACKAGE_SUPPRESS = calls to `package-suppress' to indicate packages that
-#  should be available only in particular versions of XEmacs, e.g.:
 #
-# PACKAGE_SUPPRESS = \
-#  (package-suppress 'xemacs-base \"regexp-opt\" '(emacs-version>= 21 5 11)) \
-#  (package-suppress 'xemacs-base \"easy-mmode\" '(emacs-version>= 21 5 11))
-#
+# Note: (2025-06): PACKAGE_SUPPRESS is now no longer needed, hence is no
+# longer supported
 #
 # Lisp files:
 # -----------
@@ -600,13 +596,6 @@ $(AUTOLOAD_PATH)/_pkg.el: Makefile
 	@echo "		 :version $(VERSION)" >> $(AUTOLOAD_PATH)/_pkg.el
 	@echo "          :author-version \"$(AUTHOR_VERSION)\"" >> $(AUTOLOAD_PATH)/_pkg.el
 	@echo "		 :type '$(PKG_TYPE))" >> $(AUTOLOAD_PATH)/_pkg.el
-ifneq ($(PACKAGE_SUPPRESS),)
-	@echo "" >> $(AUTOLOAD_PATH)/_pkg.el
-	@echo ";;;###autoload" >> $(AUTOLOAD_PATH)/_pkg.el
-	@echo "(when (fboundp 'package-suppress)" >> $(AUTOLOAD_PATH)/_pkg.el
-	@echo "      $(PACKAGE_SUPPRESS)" >> $(AUTOLOAD_PATH)/_pkg.el
-	@echo ")" >> $(AUTOLOAD_PATH)/_pkg.el
-endif
 
 setup-info: #  #### See if we can't CLEAN this up
 	$(XEMACS_BATCH_DIRTY) -l $(PACKAGE_NET_PACKAGES) \

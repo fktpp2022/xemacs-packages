@@ -1,3 +1,9 @@
+2025-06-05  Alan Mackenzie  <acm@muc.de>
+
+	* XEmacs.rules:
+	Remove the manipulations of PACKAGE_SUPPRESS, and references to it
+	in the comments, leaving a comment that it has been removed.
+
 2023-03-21  Aidan Kehoe  <kehoea@parhasard.net>
 
 	* XEmacs.rules:
