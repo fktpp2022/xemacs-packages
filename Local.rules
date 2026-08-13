@@ -1,0 +1,5 @@
+XEMACS_BINARY = /Users/fankai/xemacs/bin/xemacs
+XEMACS_21_5 = t
+XEMACS_INSTALLED_PACKAGES_ROOT = /Users/fankai/xemacs/share/xemacs
+NONMULE_PACKAGES = xemacs-packages
+BUILD_WITHOUT_MULE = t
