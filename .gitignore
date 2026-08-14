@@ -1,0 +1,6 @@
+# Standalone package checkouts (managed externally, not part of this repo)
+xemacs-base/
+xemacs-devel/
+mule-base/
+mule-packages/
+xemacs-packages/*/
